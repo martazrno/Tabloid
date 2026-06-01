@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16
+    container_name: postgres-db
+    environment:
+      POSTGRES_DB: tabloid
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+    ports:
+      - "5432:5432"
+
+  app:
+    image: doc1-assignment
+    container_name: doc1-app
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db

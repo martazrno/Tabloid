@@ -2,6 +2,8 @@ package via.pro4.doc1_assignment.model;
 
 import jakarta.persistence.*;
 
+import java.time.LocalDate;
+
 @Entity
 public class Story {
 
@@ -15,16 +17,15 @@ public class Story {
 
     private String title;
     private String description;
-    private String date;
+    private LocalDate date;
     private String content;
 
     public Story() {}
 
-    public Story(String title, String description, Author author, String date, String content) {
+    public Story(String title, String description, Author author, String content) {
         this.title = title;
         this.description = description;
         this.author = author;
-        this.date = date;
         this.content = content;
     }
 
@@ -34,8 +35,7 @@ public class Story {
     public void setDescription(String description) {this.description = description;}
     public Author getAuthor() {return author;}
     public void setAuthor(Author author) {this.author = author;}
-    public String getDate() {return date;}
-    public void setDate(String date) {this.date = date;}
+    public LocalDate getDate() {return date;}
     public String getContent() {return content;}
     public void setContent(String content) {this.content = content;}
     public int getId() {return id;}
