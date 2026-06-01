@@ -1,5 +1,6 @@
 name: CI
 
+# trigger on pull and push
 on:
   push:
     branches:
@@ -24,8 +25,8 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Run tests
+      - name: Run tests # run maven tests
         run: mvn test
 
-      - name: Build jar
+      - name: Build jar # build app JAR
         run: mvn package

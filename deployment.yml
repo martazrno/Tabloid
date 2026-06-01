@@ -1,3 +1,4 @@
+# deployment resource
 apiVersion: apps/v1
 kind: Deployment
 
@@ -5,7 +6,7 @@ metadata:
   name: doc1-app
 
 spec:
-  replicas: 1
+  replicas: 1 # run one app instance
 
   selector:
     matchLabels:
@@ -19,8 +20,8 @@ spec:
     spec:
       containers:
         - name: doc1-app
-          image: doc1-assignment:latest
-          imagePullPolicy: Never
+          image: doc1-assignment:latest # app container image
+          imagePullPolicy: Never # local image from Minikube node
 
           ports:
             - containerPort: 8080

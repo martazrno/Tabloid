@@ -1,3 +1,5 @@
+# expose app outside cluster
+
 apiVersion: v1
 kind: Service
 
@@ -5,7 +7,7 @@ metadata:
   name: doc1-service
 
 spec:
-  type: NodePort
+  type: NodePort # allow external access from minikube
 
   selector:
     app: doc1-app
