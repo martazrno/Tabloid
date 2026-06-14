@@ -1,9 +1,8 @@
-# for app to access db
 apiVersion: v1
 kind: Service
 
 metadata:
-  name: db # used in application.properties
+  name: db
 
 spec:
   selector:

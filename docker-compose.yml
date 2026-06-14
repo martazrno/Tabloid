@@ -1,5 +1,4 @@
 services:
-  # postgre container
   db:
     image: postgres:16
     container_name: postgres-db
@@ -10,7 +9,6 @@ services:
     ports:
       - "5432:5432"
 
-  # spring boot backend container
   app:
     image: doc1-assignment
     container_name: doc1-app
